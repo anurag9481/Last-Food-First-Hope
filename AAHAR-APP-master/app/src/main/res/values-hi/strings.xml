@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="welcome">AAHAR में आपका स्वागत है</string>
+    <string name="app_name">लास्ट फ़ूड फ़र्स्ट होप</string>
+    <string name="prompt_email">ईमेल</string>
+    <string name="prompt_password">पासवर्ड</string>
+    <string name="about">हमारे बारे में</string>
+    <string name="history">इतिहास</string>
+    <string name="aboutus">AAHAR लोगों को भूख से लड़ने के लिए सही माध्यम प्रदान करता है। हमारा लक्ष्य भारत को भूख मुक्त बनाना है।</string>
+    <string name="login">लॉगिन</string>
+    <string name="message">संदेश</string>
+    <string name="create_new">पंजीकृत नहीं हैं? यहाँ क्लिक करें</string>
+    <string name="not_register">पहले से पंजीकृत?</string>
+    <string name="name">नाम</string>
+    <string name="phone_number">फ़ोन नंबर</string>
+    <string name="register">रजिस्टर</string>
+
+    <string name="name_error">कृपया अपना नाम दर्ज करें</string>
+    <string name="phone_error">कृपया अपना फ़ोन नंबर दर्ज करें</string>
+    <string name="email_error">कृपया अपना ईमेल पता दर्ज करें</string>
+    <string name="error_invalid_email">यह ईमेल पता अमान्य है</string>
+    <string name="password_error">कृपया पासवर्ड दर्ज करें</string>
+    <string name="error_invalid_password">पासवर्ड कम से कम 6 अक्षरों का होना चाहिए</string>
+
+    <string name="foodmap">फ़ूड मैप</string>
+    <string name="mypin">मेरे पिन</string>
+    <string name="delete">हटाएँ</string>
+
+    <string name="menu_home">होम</string>
+    <string name="action_settings">सेटिंग्स</string>
+    <string name="menu_gallery">गैलरी</string>
+    <string name="menu_slideshow">स्लाइडशो</string>
+
+    <!-- Main Activity -->
+    <string name="donate">दान करें</string>
+    <string name="receive">प्राप्त करें</string>
+    <string name="food_map">फ़ूड मैप</string>
+    <string name="my_pins">मेरे पिन</string>
+    <string name="about_us">हमारे बारे में</string>
+    <string name="contact_us">संपर्क करें</string>
+    <string name="log_out">लॉग आउट</string>
+
+    <!-- Donate Activity -->
+    <string name="donor_name">दाता का नाम</string>
+    <string name="food_name">भोजन की वस्तुएँ</string>
+    <string name="description">विवरण</string>
+    <string name="address">पता</string>
+    <string name="submit">सबमिट</string>
+    <string name="food_is_perishable">क्या भोजन perishable है?</string>
+    <string name="yes">हाँ</string>
+    <string name="no">नहीं</string>
+
+    <!-- Receiver Details Activity -->
+    <string name="receiver_name">ग्राहक का नाम</string>
+    <string name="receiver_detail">ग्राहक विवरण</string>
+    <string name="your_name">आपका नाम</string>
+    <string name="your_phone_number">आपका फ़ोन नंबर</string>
+    <string name="your_address">आपका पता</string>
+    <string name="your_full_address">आपका पूरा पता</string>
+    <string name="find_donations">दान खोजें</string>
+
+    <!-- Donation Details Activity -->
+    <string name="donation_details">दान विवरण</string>
+    <string name="food_item_name">भोजन वस्तु का नाम</string>
+    <string name="donated_by">दान किया गया</string>
+
+    <string-array name="language_list">
+        <item>English</item>
+        <item>हिन्दी</item>
+        <item>ಕನ್ನಡ</item>
+        <item>தமிழ்</item>
+        <item>తెలుగు</item>
+        <item>मराठी</item>
+        <item>বাংলা</item>
+    </string-array>
+
+
+</resources>

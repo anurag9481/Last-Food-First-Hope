@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        This file is for non-theme styles, such as custom button or text styles.        All application themes should be defined in themes.xml.
+    -->
+
+</resources>

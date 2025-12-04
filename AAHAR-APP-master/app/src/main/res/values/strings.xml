@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="welcome">Welcome to AAHAR</string>
+    <string name="app_name">Last Food First Hope</string>
+    <string name="prompt_email">Email</string>
+    <string name="prompt_password">Password</string>
+    <string name="about">About Us</string>
+    <string name="history">History</string>
+    <string name="aboutus">AAHAR provides the right channels...</string>
+    <string name="login">Login</string>
+    <string name="message">Message</string>
+    <string name="create_new">Not Registered! Click here</string>
+    <string name="not_register">Already Registered?</string>
+    <string name="name">Name</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="register">Register</string>
+    <string name="name_error">Please enter your name</string>
+    <string name="phone_error">Please enter your phone number</string>
+    <string name="email_error">Please enter your email address</string>
+    <string name="error_invalid_email">This email address is invalid</string>
+    <string name="password_error">Please enter a password</string>
+    <string name="error_invalid_password">Please enter a minimum password of 6 characters</string>
+    <string name="foodmap">Food Map</string>
+    <string name="mypin">My Pins</string>
+    <string name="delete">Delete</string>
+
+    <string name="menu_home">Home</string>
+    <string name="action_settings">Settings</string>
+    <string name="menu_gallery">Gallery</string>
+    <string name="menu_slideshow">Slideshow</string>
+
+
+
+<!--string for main activity-->
+    <string name="donate">Donate</string>
+    <string name="receive">Receiver</string>
+    <string name="food_map">Food Map</string>
+    <string name="my_pins">My Pins</string>
+    <string name="about_us">About Us</string>
+    <string name="contact_us">Contact Us</string>
+    <string name="log_out">Log Out</string>
+
+<!--    string for donate activity-->
+    <string name="donor_name">Donor Name</string>
+    <string name="food_name">Food Items</string>
+    <string name="description">Description</string>
+    <string name="address">Address</string>
+    <string name="submit">Submit</string>
+    <string name="food_is_perishable">Is The Food is perishible?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+
+<!--string for reciever details activity-->
+    <string name="receiver_name">Receiver Name</string>
+    <string name="receiver_detail">Receiver Details</string>
+    <string name="your_name">Your Name</string>
+    <string name="your_phone_number">Your Phone Number</string>
+    <string name="your_address">Your Address</string>
+    <string name="your_full_address">Your Full Address</string>
+    <string name="find_donations">Find Donations</string>
+
+
+    <!--string for donation details activity-->
+    <string name="donation_details">Donation Details</string>
+    <string name="food_item_name">Food Item Name</string>
+    <string name="donated_by">Donated By</string>
+
+
+
+
+
+
+
+    <string-array name="language_list">
+        <item>English</item>
+        <item>हिन्दी</item>
+        <item>ಕನ್ನಡ</item>
+        <item>தமிழ்</item>
+        <item>తెలుగు</item>
+        <item>मराठी</item>
+        <item>বাংলা</item>
+    </string-array>
+
+
+
+</resources>

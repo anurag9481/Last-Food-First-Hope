@@ -1,0 +1,7 @@
+// Top-level build file where you can add configuration options common to all sub-projects/modules.
+// This is the CORRECT place to define plugin versions for the entire project.
+plugins {
+    // Define the plugin and version for sub-modules to use, but do NOT apply it here.
+    id 'com.android.application' version '8.13.0' apply false
+    id 'com.google.gms.google-services' version '4.4.2' apply false
+}

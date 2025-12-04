@@ -1,0 +1,88 @@
+plugins {
+    id 'com.android.application'
+    id 'com.google.gms.google-services'
+}
+
+android {
+    namespace "com.example.aahaarapp"
+    compileSdkVersion 34
+
+    defaultConfig {
+        applicationId "com.example.aahaarapp"
+        minSdkVersion 23
+        targetSdkVersion 34
+        versionCode 1
+        versionName "1.0"
+        multiDexEnabled true
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    // ***** START: FIX #1 *****
+    // This block tells Gradle to exclude specific metadata files
+    // that are duplicated across your app's dependencies.
+    packagingOptions {
+        resources {
+            excludes += '/META-INF/{AL2.0,LGPL2.1}'
+            excludes += 'META-INF/androidx.cardview_cardview.version'
+            excludes += 'META-INF/androidx.lifecycle_lifecycle-viewmodel.version'
+            excludes += 'META-INF/androidx.core_core.version'
+        }
+    }
+    // ***** END: FIX #1 *****
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+
+// This block resolves Java/Kotlin code conflicts from the old GeoFirestore library.
+configurations.all {
+    resolutionStrategy {
+        force 'com.google.firebase:firebase-firestore:24.4.1'
+        force 'com.google.firebase:firebase-auth:21.1.0'
+        force 'androidx.core:core-ktx:1.9.0'
+        force 'androidx.lifecycle:lifecycle-viewmodel-ktx:2.5.1'
+        force 'org.jetbrains.kotlin:kotlin-stdlib:1.7.20'
+    }
+}
+
+dependencies {
+    // AndroidX Java Libraries
+    implementation 'androidx.core:core:1.12.0'
+    implementation 'androidx.appcompat:appcompat:1.7.0'
+    implementation 'com.google.android.material:material:1.11.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+    implementation 'androidx.cardview:cardview:1.0.0'
+
+    // Explicit versions for Firebase libraries that match the resolutionStrategy.
+    implementation 'com.google.firebase:firebase-auth:21.1.0'
+    implementation 'com.google.firebase:firebase-firestore:24.4.1'
+
+    // ***** START: FIX #2 *****
+    // Exclude the material components from FirebaseUI to ensure this app
+    // uses the version defined above (1.11.0) and prevent resource conflicts.
+    implementation('com.firebaseui:firebase-ui-firestore:8.0.2') {
+        exclude group: 'com.google.android.material'
+    }
+    // ***** END: FIX #2 *****
+
+    // Google Play Services for Maps and Location
+    implementation 'com.google.android.gms:play-services-maps:18.2.0'
+    implementation 'com.google.android.gms:play-services-location:21.2.0'
+
+    // GeoFirestore for location queries
+    implementation 'com.github.imperiumlabs:GeoFirestore-Android:1.5.0'
+
+    // Testing Libraries
+    testImplementation 'junit:junit:4.13.2'
+    androidTestImplementation 'androidx.test.ext:junit:1.1.5'
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.5.1'
+}

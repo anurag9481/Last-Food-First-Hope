@@ -1,0 +1,21 @@
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+        maven { url "https://jitpack.io" } // for GeoFirestore
+    }
+}
+
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.PREFER_SETTINGS)
+    repositories {
+        google()             // Android dependencies
+        mavenCentral()       // Java/Kotlin libraries
+        gradlePluginPortal() // Gradle plugins
+        maven { url "https://jitpack.io" } // JitPack libraries
+    }
+}
+
+rootProject.name = "AAHAR-APP-master"
+include(":app")

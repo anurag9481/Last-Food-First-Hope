@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!--
+        This is the Base Application Theme for AahaarApp.
+        It uses the colors defined in your colors.xml file.
+    -->
+    <style name="Theme.AahaarApp" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryVariant">@color/colorPrimaryDark</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <!-- Secondary brand color (for buttons, highlights, etc.). -->
+        <item name="colorSecondary">@color/colorAccent</item>
+        <item name="colorOnSecondary">@color/white</item>
+
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+
+        <!-- Set the default window background to your dark gray color. -->
+        <item name="android:windowBackground">@color/gray</item>
+    </style>
+
+    <!--
+    THIS IS THE NEW STYLE YOU MUST ADD.
+    It uses your existing @color/gray for the background.
+    -->
+    <style name="SplashScreen" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Set the splash screen background directly to your gray color -->
+        <item name="android:windowBackground">@color/gray</item>
+        <!-- Set the status bar color to match -->
+        <item name="android:statusBarColor">@color/gray</item>
+    </style>
+
+</resources>

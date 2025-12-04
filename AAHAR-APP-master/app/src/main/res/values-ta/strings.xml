@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="welcome">AAHAR-க்கு வரவேற்கிறோம்</string>
+    <string name="app_name">லாஸ்ட் ஃபுட் ஃபர்ஸ்ட் ஹோப்</string>
+    <string name="prompt_email">இமெயில்</string>
+    <string name="prompt_password">கடவுச்சொல்</string>
+    <string name="about">எங்களை பற்றி</string>
+    <string name="history">வரலாறு</string>
+    <string name="aboutus">இந்தியாவை பசியற்ற நாடாக மாற்றுவது AAHAR இன் இலக்காகும்.</string>
+    <string name="login">லாகின்</string>
+    <string name="message">செய்தி</string>
+    <string name="create_new">பதிவு செய்யவில்லையா? இங்கே கிளிக் செய்யவும்</string>
+    <string name="not_register">ஏற்கனவே பதிவு செய்துள்ளீர்களா?</string>
+    <string name="name">பெயர்</string>
+    <string name="phone_number">தொலைபேசி எண்</string>
+    <string name="register">பதிவு</string>
+
+    <string name="name_error">தயவு செய்து உங்கள் பெயரை எழுதுங்கள்</string>
+    <string name="phone_error">தயவு செய்து உங்கள் தொலைபேசி எண்ணை எழுதுங்கள்</string>
+    <string name="email_error">தயவு செய்து இமெயில் எழுதுங்கள்</string>
+    <string name="error_invalid_email">தவறான இமெயில்</string>
+    <string name="password_error">கடவுச்சொல்லை எழுதுங்கள்</string>
+    <string name="error_invalid_password">குறைந்தது 6 எழுத்துகள் கொண்ட கடவுச்சொல் அவசியம்</string>
+
+    <string name="donate">நன்கொடை</string>
+    <string name="receive">பெறுக</string>
+    <string name="foodmap">உணவு வரைபடம்</string>
+    <string name="mypin">என் பின்</string>
+    <string name="about_us">எங்களை பற்றி</string>
+    <string name="contact_us">எங்களை தொடர்பு கொள்க</string>
+    <string name="log_out">லாக் அவுட்</string>
+
+    <string name="donor_name">தானம் வழங்குபவரின் பெயர்</string>
+    <string name="food_name">உணவுப் பொருளின் பெயர்</string>
+    <string name="description">விளக்கம்</string>
+    <string name="address">முகவரி</string>
+    <string name="submit">சமர்ப்பிக்க</string>
+    <string name="food_is_perishable">உணவு விரைவில் கெடுபிடி அடையுமா?</string>
+    <string name="yes">ஆம்</string>
+    <string name="no">இல்லை</string>
+
+    <string name="receiver_name">பெறுபவரின் பெயர்</string>
+    <string name="receiver_detail">பெறுபவரின் விவரம்</string>
+    <string name="your_name">உங்கள் பெயர்</string>
+    <string name="your_phone_number">உங்கள் தொலைபேசி எண்</string>
+    <string name="your_address">உங்கள் முகவரி</string>
+    <string name="your_full_address">உங்கள் முழுமையான முகவரி</string>
+    <string name="find_donations">நன்கொடைகளை தேடுக</string>
+
+    <string name="donation_details">நன்கொடை விவரங்கள்</string>
+    <string name="food_item_name">உணவுப் பொருளின் பெயர்</string>
+    <string name="donated_by">தானம் செய்தவர்</string>
+
+    <string-array name="language_list">
+        <item>English</item>
+        <item>हिन्दी</item>
+        <item>ಕನ್ನಡ</item>
+        <item>தமிழ்</item>
+        <item>తెలుగు</item>
+        <item>मराठी</item>
+        <item>বাংলা</item>
+    </string-array>
+
+</resources>

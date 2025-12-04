@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="welcome">AAHAR ಗೆ ಸ್ವಾಗತ</string>
+    <string name="app_name">ಲಾಸ್ಟ್ ಫುಡ್ ಫಸ್ಟ್ ಹೋಪ್</string>
+    <string name="prompt_email">ಇಮೇಲ್</string>
+    <string name="prompt_password">ಪಾಸ್ವರ್ಡ್</string>
+    <string name="about">ನಮ್ಮ ಬಗ್ಗೆ</string>
+    <string name="history">ಇತಿಹಾಸ</string>
+    <string name="aboutus">AAHAR ಭಾರತವನ್ನು ಹಸಿವು ಮುಕ್ತಗೊಳಿಸುವ ಗುರಿ ಹೊಂದಿದೆ.</string>
+    <string name="login">ಲಾಗಿನ್</string>
+    <string name="message">ಸಂದೇಶ</string>
+    <string name="create_new">ನೋಂದಾಯಿಸಿಲ್ಲವೇ? ಇಲ್ಲಿ ಕ್ಲಿಕ್ ಮಾಡಿ</string>
+    <string name="not_register">ಈಗಾಗಲೇ ನೋಂದಾಯಿಸಲಾಗಿದೆ?</string>
+    <string name="name">ಹೆಸರು</string>
+    <string name="phone_number">ಫೋನ್ ಸಂಖ್ಯೆ</string>
+    <string name="register">ನೋಂದಣಿ</string>
+
+    <string name="name_error">ದಯವಿಟ್ಟು ನಿಮ್ಮ ಹೆಸರನ್ನು ನಮೂದಿಸಿ</string>
+    <string name="phone_error">ದಯವಿಟ್ಟು ನಿಮ್ಮ ಫೋನ್ ಸಂಖ್ಯೆಯನ್ನು ನಮೂದಿಸಿ</string>
+    <string name="email_error">ದಯವಿಟ್ಟು ಇಮೇಲ್ ನಮೂದಿಸಿ</string>
+    <string name="error_invalid_email">ಅಮಾನ್ಯ ಇಮೇಲ್</string>
+    <string name="password_error">ಪಾಸ್ವರ್ಡ್ ನಮೂದಿಸಿ</string>
+    <string name="error_invalid_password">ಕನಿಷ್ಠ 6 ಅಕ್ಷರಗಳ ಪಾಸ್ವರ್ಡ್ ಬೇಕು</string>
+
+    <string name="donate">ದಾನ ಮಾಡಿ</string>
+    <string name="receive">ಸ್ವೀಕರಿಸಿ</string>
+    <string name="foodmap">ಆಹಾರ ನಕ್ಷೆ</string>
+    <string name="mypin">ನನ್ನ ಪಿನ್‌ಗಳು</string>
+    <string name="about_us">ನಮ್ಮ ಬಗ್ಗೆ</string>
+    <string name="contact_us">ಸಂಪರ್ಕಿಸಿ</string>
+    <string name="log_out">ಲಾಗ್ ಔಟ್</string>
+
+    <string name="donor_name">ದಾನಿಗಳ ಹೆಸರು</string>
+    <string name="food_name">ಆಹಾರ ಪದಾರ್ಥಗಳು</string>
+    <string name="description">ವಿವರಣೆ</string>
+    <string name="address">ವಿಳಾಸ</string>
+    <string name="submit">ಸಲ್ಲಿಸಿ</string>
+    <string name="food_is_perishable">ಆಹಾರ ನಾಶವಾಗುವದುವೇ?</string>
+    <string name="yes">ಹೌದು</string>
+    <string name="no">ಇಲ್ಲ</string>
+
+    <string name="receiver_name">ಸ್ವೀಕರಿಸುವವರ ಹೆಸರು</string>
+    <string name="receiver_detail">ಸ್ವೀಕರಿಸುವ ವಿವರಗಳು</string>
+    <string name="your_name">ನಿಮ್ಮ ಹೆಸರು</string>
+    <string name="your_phone_number">ನಿಮ್ಮ ಫೋನ್ ಸಂಖ್ಯೆ</string>
+    <string name="your_address">ನಿಮ್ಮ ವಿಳಾಸ</string>
+    <string name="your_full_address">ನಿಮ್ಮ ಪೂರ್ಣ ವಿಳಾಸ</string>
+    <string name="find_donations">ದಾನಗಳನ್ನು ಹುಡುಕಿ</string>
+
+    <string name="donation_details">ದಾನ ವಿವರಗಳು</string>
+    <string name="food_item_name">ಆಹಾರ ಪದಾರ್ಥದ ಹೆಸರು</string>
+    <string name="donated_by">ಯಾರಿಂದ ದಾನ</string>
+
+    <string-array name="language_list">
+        <item>English</item>
+        <item>हिन्दी</item>
+        <item>ಕನ್ನಡ</item>
+        <item>தமிழ்</item>
+        <item>తెలుగు</item>
+        <item>मराठी</item>
+        <item>বাংলা</item>
+    </string-array>
+
+
+</resources>

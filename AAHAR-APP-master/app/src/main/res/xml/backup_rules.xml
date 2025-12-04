@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- This is a standard rule to exclude everything from auto-backup.
+         You can customize this to include specific domains if needed.
+         Learn more at: https://developer.android.com/guide/topics/data/autobackup -->
+    <exclude domain="root" />
+    <exclude domain="file" />
+    <exclude domain="database" />
+    <exclude domain="sharedpref" />
+    <exclude domain="external" />
+</full-backup-content>
+    

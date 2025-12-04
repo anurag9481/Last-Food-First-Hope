@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <!--
+    This is the standard gradient background used across the app.
+    The angle is set to 45 degrees for a consistent diagonal effect.
+    -->
+    <gradient
+        android:angle="45"
+        android:startColor="#8E2DE2"
+        android:endColor="#4A00E0"
+        android:type="linear" />
+</shape>

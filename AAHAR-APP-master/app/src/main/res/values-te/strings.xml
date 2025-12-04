@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="welcome">AAHAR-এ স্বাগতম</string>
+    <string name="app_name">লাস্ট ফুড ফার্স্ট হোপ</string>
+    <string name="prompt_email">ইমেইল</string>
+    <string name="prompt_password">পাসওয়ার্ড</string>
+    <string name="about">আমাদের সম্পর্কে</string>
+    <string name="history">ইতিহাস</string>
+    <string name="aboutus">AAHAR ভারতের ক্ষুধামুক্ত দেশ গড়ার লক্ষ্য নিয়ে কাজ করে।</string>
+    <string name="login">লগইন</string>
+    <string name="message">বার্তা</string>
+    <string name="create_new">নিবন্ধিত নন? এখানে ক্লিক করুন</string>
+    <string name="not_register">ইতিমধ্যেই নিবন্ধিত?</string>
+    <string name="name">নাম</string>
+    <string name="phone_number">ফোন নম্বর</string>
+    <string name="register">নিবন্ধন</string>
+
+    <string name="name_error">দয়া করে আপনার নাম লিখুন</string>
+    <string name="phone_error">দয়া করে আপনার ফোন নম্বর লিখুন</string>
+    <string name="email_error">দয়া করে ইমেইল লিখুন</string>
+    <string name="error_invalid_email">অবৈধ ইমেইল</string>
+    <string name="password_error">পাসওয়ার্ড লিখুন</string>
+    <string name="error_invalid_password">কমপক্ষে ৬ অক্ষরের পাসওয়ার্ড প্রয়োজন</string>
+
+    <string name="donate">দান করুন</string>
+    <string name="receive">গ্রহণ করুন</string>
+    <string name="foodmap">ফুড ম্যাপ</string>
+    <string name="mypin">আমার পিন</string>
+    <string name="about_us">আমাদের সম্পর্কে</string>
+    <string name="contact_us">যোগাযোগ করুন</string>
+    <string name="log_out">লগ আউট</string>
+
+    <string name="donor_name">দাতার নাম</string>
+    <string name="food_name">খাবারের আইটেম</string>
+    <string name="description">বিবরণ</string>
+    <string name="address">ঠিকানা</string>
+    <string name="submit">জমা দিন</string>
+    <string name="food_is_perishable">খাবারটি কি নষ্ট হওয়ার মত?</string>
+    <string name="yes">হ্যাঁ</string>
+    <string name="no">না</string>
+
+    <string name="receiver_name">গ্রাহকের নাম</string>
+    <string name="receiver_detail">গ্রাহকের বিবরণ</string>
+    <string name="your_name">আপনার নাম</string>
+    <string name="your_phone_number">আপনার ফোন নম্বর</string>
+    <string name="your_address">আপনার ঠিকানা</string>
+    <string name="your_full_address">আপনার সম্পূর্ণ ঠিকানা</string>
+    <string name="find_donations">দানের তথ্য খুঁজুন</string>
+
+    <string name="donation_details">দান সম্পর্কিত বিবরণ</string>
+    <string name="food_item_name">খাবারের নাম</string>
+    <string name="donated_by">দান করেছেন</string>
+
+    <string-array name="language_list">
+        <item>English</item>
+        <item>हिन्दी</item>
+        <item>ಕನ್ನಡ</item>
+        <item>தமிழ்</item>
+        <item>తెలుగు</item>
+        <item>मराठी</item>
+        <item>বাংলা</item>
+    </string-array>
+</resources>
